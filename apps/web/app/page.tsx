@@ -1,7 +1,6 @@
 import Image, { type ImageProps } from "next/image";
 import { Button } from "@repo/ui/button";
 import styles from "./page.module.css";
-import {prismaClient} from "@repo/prisma/client"
 
 type Props = Omit<ImageProps, "src"> & {
   srcLight: string;
@@ -84,7 +83,6 @@ export default function Home() {
           Examples
         </a>
         <a
-      
           href="https://turborepo.com?utm_source=create-turbo"
           target="_blank"
           rel="noopener noreferrer"

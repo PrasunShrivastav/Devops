@@ -1,0 +1,23 @@
+{
+  "name": "https",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+   "buid":"tsc --b",
+   "dev":"npm run build && npm run start",
+   "start":"node ./dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0",
+    "@repo/prisma":"workspace:*"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@repo/typescript-config":"workspace:*"
+  }
+}
